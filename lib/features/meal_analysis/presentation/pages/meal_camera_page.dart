@@ -53,8 +53,7 @@ class _MealCameraPageState extends State<MealCameraPage> {
         flexibleSpace: Container(
           decoration: BoxDecoration(
             gradient: LinearGradient(
-              colors: [Color(0xFF2ECC71), Color(0xFF16A085)]
-              ,
+              colors: [Color(0xFF2ECC71), Color(0xFF16A085)],
               begin: Alignment.topLeft,
               end: Alignment.bottomRight,
             ),
