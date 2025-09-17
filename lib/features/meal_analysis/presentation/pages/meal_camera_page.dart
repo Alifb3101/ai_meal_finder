@@ -47,10 +47,19 @@ class _MealCameraPageState extends State<MealCameraPage> {
     return Scaffold(
       backgroundColor: Colors.grey[100],
       appBar: AppBar(
-        title: const Text('Meal Analyzer'),
+        title: const Text('Meal Analyzer', style: TextStyle(color: Colors.white),),
         centerTitle: true,
         elevation: 0,
-        backgroundColor: Colors.teal,
+        flexibleSpace: Container(
+          decoration: BoxDecoration(
+            gradient: LinearGradient(
+              colors: [Color(0xFF2ECC71), Color(0xFF16A085)]
+              ,
+              begin: Alignment.topLeft,
+              end: Alignment.bottomRight,
+            ),
+          ),
+        ),
       ),
       body: Padding(
         padding: const EdgeInsets.all(16.0),
